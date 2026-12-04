@@ -312,12 +312,12 @@ nav a:hover {
     display: grid;
     justify-content: center;
     align-items: center;
-    margin-left: 400px;
-    margin-right: 400px;
+    margin-left: 200px;
+    margin-right: 200px;
     padding-top: 50px;
     padding-bottom: 50px;
     /*padding-left: 0; */
-    grid-template-columns: repeat(2, 250px);
+    grid-template-columns: repeat(3, 250px);
     border: 2px solid black;
     border-radius: 15px;
     box-shadow: 0 0 500px black,
@@ -330,7 +330,11 @@ nav a:hover {
 .python,
 .html,
 .css,
-.javascript {
+.javascript,
+.machine_learning,
+.AI,
+.mern,
+.mysql {
     border: 2px solid black;
     border-radius: 10px;
     box-shadow: 0 0 5px black,
@@ -343,7 +347,10 @@ nav a:hover {
 .fa-python,
 .fa-html5,
 .fa-css3-alt,
-.fa-js {
+.fa-js,
+.fa-hexagon-nodes,
+.fa-robot,
+.fa-database {
     font-size: 40px;
 }
 .professionalskills h3{
